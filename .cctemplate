@@ -1,0 +1,13 @@
+{
+  "metadata": {
+    "version": "1"
+  },
+  "name": "Parser Templates",
+  "templates": [
+    {
+      "name": "Python Parser (Minimal)",
+      "path": "python-parser-minimal",
+      "description": "Minimal parser framework with requests"
+    }
+  ]
+}
